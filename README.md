@@ -20,7 +20,7 @@ I find the bugs that matter before users do. I am an experienced QA engineer tes
 | [**smart-metering-plc-tests**](https://github.com/rym-zoghlami/smart-metering-plc-tests) | Robot Framework · Pytest · Python | Energy domain: PLC mesh simulator, noise injection, topology changes, CRC & index checks · mutation-checked |
 | [**robot-framework-tests**](https://github.com/rym-zoghlami/robot-framework-tests) | Robot Framework · Selenium · Requests · Python | Hotel site: UI + API + cross-layer price checks · page objects · data-driven boundaries |
 | [**bdd-security-tests**](https://github.com/rym-zoghlami/bdd-security-tests) | Cucumber · Gherkin · OWASP Top 10 | BDD scenarios a PO can read · access control, auth, injection, headers · 7 real security findings tracked |
-| **appium-mobile-tests** *(coming soon)* | Appium · WebdriverIO · Android | Accessibility-id selectors · interruption test · CI on an Android emulator |
+| [**appium-mobile-tests**](https://github.com/rym-zoghlami/appium-mobile-tests) | Appium · WebdriverIO · Android | Accessibility-id selectors · interruption test · CI on an Android emulator |
 | [**sauce-demo-python**](https://github.com/rym-zoghlami/sauce-demo-python) | Selenium · Pytest · Python | Page objects · HTML report · GitHub Actions |
 | [**qa-portfolio**](https://github.com/rym-zoghlami/qa-portfolio) | HTML · CSS | Case studies, test strategy, real bug reports (anonymised) |
 
