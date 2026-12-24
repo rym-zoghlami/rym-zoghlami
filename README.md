@@ -15,7 +15,7 @@ I find the bugs that matter before users do. I am an experienced QA engineer tes
 
 | Project | Stack | Highlights |
 |---|---|---|
-| **api-testing-postman** *(coming soon)* | Postman · Newman · GitHub Actions | Hotel-booking API: CRUD, auth, negative and contract tests · self-cleaning data · HTML report |
+| [**api-testing-postman**](https://github.com/rym-zoghlami/api-testing-postman) | Postman · Newman · GitHub Actions | Hotel-booking API: CRUD, auth, negative and contract tests · self-cleaning data · HTML report |
 | [**cypress-e2e-tests**](https://github.com/rym-zoghlami/cypress-e2e-tests) | Cypress · JavaScript | Page objects · data-driven negative tests · `cy.session` · Chrome + Electron in CI |
 | [**smart-metering-plc-tests**](https://github.com/rym-zoghlami/smart-metering-plc-tests) | Robot Framework · Pytest · Python | Energy domain: PLC mesh simulator, noise injection, topology changes, CRC & index checks · mutation-checked |
 | [**robot-framework-tests**](https://github.com/rym-zoghlami/robot-framework-tests) | Robot Framework · Selenium · Requests · Python | Hotel site: UI + API + cross-layer price checks · page objects · data-driven boundaries |
